@@ -22,7 +22,7 @@
 *.pdb
 *.opendb
 *.VC.db
-
+*.log
 # Unity IDE cache
 .vs/
 .gradle/
