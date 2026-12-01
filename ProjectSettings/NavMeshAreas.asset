@@ -71,7 +71,7 @@ NavMeshProjectSettings:
     cost: 1
   m_LastAgentTypeID: -887442657
   m_Settings:
-  - serializedVersion: 3
+  - serializedVersion: 2
     agentTypeID: 0
     agentRadius: 0.5
     agentHeight: 2
