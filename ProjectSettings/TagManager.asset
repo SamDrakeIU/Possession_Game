@@ -9,6 +9,7 @@ TagManager:
   - Red Zone
   - Purple Zone
   - Blue Zone
+  - Door
   layers:
   - Default
   - TransparentFX
