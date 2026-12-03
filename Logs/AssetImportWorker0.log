@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/staging' branch; Version is '6000.3.21f1 (c02631ffc030) revision 12592689'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 10  (10.0.19045) 64bit Core' Language: 'en' Physical Memory: 16310 MB
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13176" at "2026-12-01T13:01:57.6348096Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13176" at "2026-12-03T15:35:50.2239042Z"
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-01T13:01:57Z
+Date: 2026-12-03T15:35:50Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.21f1\Editor\Unity.exe
@@ -19,9 +19,9 @@ D:/School/N330/Final Project Prototype
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-61004
+57431
 -parentPid
-19356
+145584
 -analyticsCloudUserId
 2476035687145
 -analyticsCloudProjectId
@@ -81,12 +81,12 @@ D:/School/N330/Final Project Prototype
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [60728]  Target information:
+Player connection [13872]  Target information:
 
-Player connection [60728]  * "[IP] 192.168.1.129 [Port] 0 [Flags] 2 [Guid] 1331347449 [EditorId] 1331347449 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-L2CR94N) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [13872]  * "[IP] 192.168.1.129 [Port] 0 [Flags] 2 [Guid] 3846495670 [EditorId] 3846495670 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-L2CR94N) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [60728] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [60728] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [13872] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [13872] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -98,7 +98,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 17.12 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 3.14 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.21f1 (c02631ffc030)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/Resources/UnitySubsystems
@@ -114,31 +114,29 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56292
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56480
 Begin MonoManager ReloadAssembly
-Registering precompiled unity dll's ...
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
-Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-[Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.18.1'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-13176"
 [Licensing::IpcConnector] LicenseClient-13176 channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13176-6000.3.21" at "2026-12-01T13:01:58.7155513Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 58260, path: "C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13176-6000.3.21" at "2026-12-03T15:35:51.2135729Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 1652, path: "C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.1+9fbee8e
-  Session Id:              73b99eaf8fb445caba6dbdf120980775
-  Correlation Id:          8de3f7587f03e3d51d6afd20ecae5585
-  External correlation Id: 9186536482766035834
+  Session Id:              59008d5639324a789fb10ab291df518f
+  Correlation Id:          547cc0e40a4fe9386fb76335fd952def
+  External correlation Id: 4110356038381876586
   Machine Id:              Ue1SxZPCnnrSTpgt6LWfE2dLVYM=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-13176-6000.3.21" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13176-6000.3.21-notifications" at "2026-12-01T13:01:58.7316682Z"
-[Licensing::Module] Licensing Background thread has ended after 1.10s
-[Licensing::Module] Licensing is initialized (took 0.08s).
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13176-6000.3.21-notifications" at "2026-12-03T15:35:51.2214429Z"
+[Licensing::Module] Licensing Background thread has ended after 1.00s
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 2476035687145-UnityPersXXXX
@@ -148,8 +146,8 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.21f1/
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
 [Licensing::Client] Successfully resolved entitlement details
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
-Registered in 0.095463 seconds.
-- Loaded All Assemblies, in  0.633 seconds
+Registered in 0.007931 seconds.
+- Loaded All Assemblies, in  0.473 seconds
 [usbmuxd] Start listen thread
 [usbmuxd] Listen thread started
 Native extension for iOS target not found
@@ -163,35 +161,35 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.461 seconds
-Domain Reload Profiling: 1090ms
-	BeginReloadAssembly (240ms)
+- Finished resetting the current domain, in  0.391 seconds
+Domain Reload Profiling: 859ms
+	BeginReloadAssembly (142ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (42ms)
-	RebuildNativeTypeToScriptingClass (13ms)
-	initialDomainReloadingComplete (151ms)
-	LoadAllAssembliesAndSetupDomain (183ms)
-		LoadAssemblies (238ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (61ms)
+	LoadAllAssembliesAndSetupDomain (216ms)
+		LoadAssemblies (141ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (177ms)
-			TypeCache.Refresh (175ms)
-				TypeCache.ScanAssembly (159ms)
+		AnalyzeDomain (208ms)
+			TypeCache.Refresh (206ms)
+				TypeCache.ScanAssembly (190ms)
 			BuildScriptInfoCaches (0ms)
-			ResolveRequiredComponents (1ms)
-	FinalizeReload (461ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (391ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (408ms)
+		SetupLoadedEditorAssemblies (359ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (83ms)
-			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (70ms)
-			ProcessInitializeOnLoadAttributes (122ms)
-			ProcessInitializeOnLoadMethodAttributes (129ms)
+			InitializePlatformSupportModulesInManaged (69ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (81ms)
+			ProcessInitializeOnLoadAttributes (130ms)
+			ProcessInitializeOnLoadMethodAttributes (77ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -201,8 +199,8 @@ Domain Reload Profiling: 1090ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  1.014 seconds
-Refreshing native plugins compatible for Editor in 2.57 ms, found 4 plugins.
+- Loaded All Assemblies, in  0.760 seconds
+Refreshing native plugins compatible for Editor in 1.72 ms, found 4 plugins.
 Native extension for iOS target not found
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
@@ -211,7 +209,7 @@ Native extension for WebGL target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 1.67 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 1.16 ms, found 4 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -236,153 +234,477 @@ UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
 
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.391 seconds
-Domain Reload Profiling: 2400ms
-	BeginReloadAssembly (191ms)
+- Finished resetting the current domain, in  1.270 seconds
+Domain Reload Profiling: 2025ms
+	BeginReloadAssembly (168ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (6ms)
+		DisableScriptedObjects (5ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (32ms)
-	RebuildCommonClasses (38ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (40ms)
-	LoadAllAssembliesAndSetupDomain (729ms)
-		LoadAssemblies (599ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (501ms)
+		LoadAssemblies (351ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (241ms)
-			TypeCache.Refresh (173ms)
-				TypeCache.ScanAssembly (159ms)
-			BuildScriptInfoCaches (57ms)
-			ResolveRequiredComponents (7ms)
-	FinalizeReload (1391ms)
+		AnalyzeDomain (248ms)
+			TypeCache.Refresh (175ms)
+				TypeCache.ScanAssembly (161ms)
+			BuildScriptInfoCaches (59ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1270ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1150ms)
+		SetupLoadedEditorAssemblies (1097ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (9ms)
-			SetLoadedEditorAssemblies (5ms)
+			SetLoadedEditorAssemblies (4ms)
 			BeforeProcessingInitializeOnLoad (135ms)
-			ProcessInitializeOnLoadAttributes (937ms)
-			ProcessInitializeOnLoadMethodAttributes (55ms)
-			AfterProcessingInitializeOnLoad (9ms)
+			ProcessInitializeOnLoadAttributes (881ms)
+			ProcessInitializeOnLoadMethodAttributes (58ms)
+			AfterProcessingInitializeOnLoad (11ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 1.42 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 1.45 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
 Curl error 3: URL rejected: Malformed input to a URL function
-Unloading 6647 unused Assets / (4.6 MB). Loaded Objects now: 7459.
-Memory consumption went from 158.9 MB to 154.3 MB.
-Total: 19.341100 ms (FindLiveObjects: 0.720700 ms CreateObjectMapping: 0.818300 ms MarkObjects: 15.470800 ms  DeleteObjects: 2.330400 ms)
+Unloading 6701 unused Assets / (4.2 MB). Loaded Objects now: 7536.
+Memory consumption went from 174.9 MB to 170.6 MB.
+Total: 17.948600 ms (FindLiveObjects: 0.923600 ms CreateObjectMapping: 0.405400 ms MarkObjects: 14.802200 ms  DeleteObjects: 1.816600 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 307571.294540 seconds.
-  path: Assets/Unity.VisualScripting.Generated/VisualScripting.Core
-  artifactKey: Guid(4380c0d7db76a774ab3ace3a84de4df1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Unity.VisualScripting.Generated/VisualScripting.Core using Guid(4380c0d7db76a774ab3ace3a84de4df1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fb10dac3107826cf609a2aa880ca257b') in 0.0472712 seconds
+  Time since last request: 489603.154243 seconds.
+  path: Assets/Scenes/Room Template.unity
+  artifactKey: Guid(2e868f8c724e2ae41b60be1181e4d2a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Room Template.unity using Guid(2e868f8c724e2ae41b60be1181e4d2a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '23d10686be45a5e473cc703953ee9d4c') in 0.0643911 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000017 seconds.
-  path: Assets/PossessableObject.prefab
-  artifactKey: Guid(76d06e5e09d5adb47864f93c11d3e211) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/PossessableObject.prefab using Guid(76d06e5e09d5adb47864f93c11d3e211) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '96204f7bdb80690af916d96022dae23b') in 0.4487527 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+  path: Assets/Scenes/Room.scenetemplate
+  artifactKey: Guid(c92c2365ab499ea46b851da13fcc2f23) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Room.scenetemplate using Guid(c92c2365ab499ea46b851da13fcc2f23) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b18fcee5a6b3cb66b31c2dc7513b9ec9') in 0.08098 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 151
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Unity.VisualScripting.Generated/VisualScripting.Flow
-  artifactKey: Guid(88897ac3f6536d1468d660c93641fa4f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Unity.VisualScripting.Generated/VisualScripting.Flow using Guid(88897ac3f6536d1468d660c93641fa4f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '75f965a462d81d94130fbf4aa4a9e566') in 0.0076664 seconds
+  Time since last request: 37.790224 seconds.
+  path: Assets/exit_button.png
+  artifactKey: Guid(d3a6ac31e5f005f44a53b734d09fb28c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/exit_button.png using Guid(d3a6ac31e5f005f44a53b734d09fb28c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b928d994df634d9b73cba7deb22b45e8') in 0.0473081 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.905437 seconds.
+  path: Assets/exit_button.png
+  artifactKey: Guid(d3a6ac31e5f005f44a53b734d09fb28c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/exit_button.png using Guid(d3a6ac31e5f005f44a53b734d09fb28c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8974928223f22f68f067c0575c2c27b7') in 0.0366819 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 2710.759075 seconds.
-  path: Assets/Scenes
-  artifactKey: Guid(9c53962885c2c4f449125a979d6ad240) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes using Guid(9c53962885c2c4f449125a979d6ad240) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ae1af5c61b2fd4bcacfc65f55f013a75') in 0.0014128 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 51.840360 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '519e6f079c689057408334836b934b03') in 0.0180077 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 51
 
 ========================================================================
 Received Import Request.
-  Time since last request: 22.551749 seconds.
-  path: Assets/Scenes/Possseion
-  artifactKey: Guid(92aa45cfa49a5674398c0fc62d54bc84) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Possseion using Guid(92aa45cfa49a5674398c0fc62d54bc84) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ce183d3729db06615740b8b0488f814c') in 0.0004791 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 0.923587 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1d82b6f23b00b30866006d9686204a45') in 0.0353182 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 51
 
 ========================================================================
 Received Import Request.
-  Time since last request: 20.039117 seconds.
-  path: Assets/Scenes/Possseion.unity
-  artifactKey: Guid(f394bc6e2b9a1e94894981b33a99c1d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Possseion.unity using Guid(f394bc6e2b9a1e94894981b33a99c1d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '917d6168977220d4340d85d6f16b2f13') in 0.0005816 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 49.535434 seconds.
+  path: Assets/exit_button.png
+  artifactKey: Guid(d3a6ac31e5f005f44a53b734d09fb28c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/exit_button.png using Guid(d3a6ac31e5f005f44a53b734d09fb28c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '292fe1b0e10d9926d60ce3a7a7a323be') in 0.0247819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.802277 seconds.
-  path: Assets/Scenes/SampleScene.unity
-  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/SampleScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '436f7210b8dbac07dc9c45cad6813f3b') in 0.0005826 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 0.892526 seconds.
+  path: Assets/exit_button.png
+  artifactKey: Guid(d3a6ac31e5f005f44a53b734d09fb28c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/exit_button.png using Guid(d3a6ac31e5f005f44a53b734d09fb28c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2e00a40fad17356fefda6f0e3e42b5a0') in 0.0147344 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 17.184714 seconds.
-  path: Assets/Scenes/Hallway.unity
-  artifactKey: Guid(293396ffdd96a4746838457338d84f18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/Hallway.unity using Guid(293396ffdd96a4746838457338d84f18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '411348771d8e851ca32eacb629e70d5f') in 0.0286943 seconds
+  Time since last request: 17.945699 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8919dc1a7b53778a8d436c6f7a4b606b') in 0.0107447 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 52
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.929633 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7e408e0fd20f88780030d3620fc7f096') in 0.0197741 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 52
+
+========================================================================
+Received Import Request.
+  Time since last request: 14.781977 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '11ccecede0550fc3c0ca57fe7e95d08a') in 0.0108659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 61
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.928007 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a52fc37bfbfc8168b093ef557d5c5bce') in 0.0190126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 61
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.793309 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b30cd9945aee1a6ba9f1028e677d3e73') in 0.0115782 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 61
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.934865 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4d1b7ba365df66b07a33c773bb87e7d2') in 0.0226593 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 61
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.012822 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fc7e4fa05940f19ef063345eb039cc0e') in 0.0124059 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 61
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.931611 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '21752391b0f983183eb162c40ecd78da') in 0.0255401 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 61
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.183102 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b80bb566fb896fa78e755ecda178d457') in 0.0126654 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 61
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.932258 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '279384dffa84f42fbd45f82e769447f2') in 0.022919 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 61
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.392283 seconds.
+  path: Assets/hoverexit_button.png
+  artifactKey: Guid(49a151f44c97fb44586d9826c9266700) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hoverexit_button.png using Guid(49a151f44c97fb44586d9826c9266700) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3f724677826ac0f4dbe711c7f6123e31') in 0.0095479 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.922865 seconds.
+  path: Assets/hoverexit_button.png
+  artifactKey: Guid(49a151f44c97fb44586d9826c9266700) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/hoverexit_button.png using Guid(49a151f44c97fb44586d9826c9266700) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2113a7829423d4bfcb29c92903662337') in 0.0109872 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 1195.878186 seconds.
-  path: Assets/Scenes/Hallway.unity
-  artifactKey: Guid(293396ffdd96a4746838457338d84f18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Hallway.unity using Guid(293396ffdd96a4746838457338d84f18) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '828bf14afcbdbe67e3f4f163d27224f3') in 0.0006015 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 7.847759 seconds.
+  path: Assets/hoverexit_button.png
+  artifactKey: Guid(49a151f44c97fb44586d9826c9266700) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hoverexit_button.png using Guid(49a151f44c97fb44586d9826c9266700) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ddca3e27bfbdee0e00c4144ae3345e3f') in 0.0106311 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 735.279458 seconds.
-  path: Assets/Test Mats/New Material.mat
-  artifactKey: Guid(3d0e8b6ddfa470245b8897192581a673) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Test Mats/New Material.mat using Guid(3d0e8b6ddfa470245b8897192581a673) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5ac906b1b368eb474488ab0f3daa54a2') in 0.1504145 seconds
+  Time since last request: 0.909933 seconds.
+  path: Assets/hoverexit_button.png
+  artifactKey: Guid(49a151f44c97fb44586d9826c9266700) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/hoverexit_button.png using Guid(49a151f44c97fb44586d9826c9266700) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '59fd45bd108c871e7d044c9c4bbdaeb6') in 0.010942 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 23.024256 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9c88fd0a48fa5ab72a94a09496e1c0f7') in 0.011585 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.935559 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '10355e871920e743bad198542aa18d39') in 0.0195597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 40.982740 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '37cda8159f9ce19347b2f44a34825865') in 0.0122532 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.934092 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '055f3d01c9c147bec29c032368907e08') in 0.0198672 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.052603 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1e29bf029404960ae857c8c5d32da3a2') in 0.0114638 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.935190 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '75cdbfa8fef8e6d9b544d913a8c0315c') in 0.0207807 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.346638 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e5d5ffefe19cc8e9fd1af6a51cfbaad8') in 0.0116884 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.935703 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '47e92f4c2cba893f242a0fb0be982dee') in 0.018779 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.382240 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2f03ec23a1102f1fedadc9a56cbad977') in 0.0111515 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.934639 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '284c18066154f623028401ff883112ea') in 0.0217217 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.404310 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '957de63b5602cd9a6982e2eebaf95c1f') in 0.0113601 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.938477 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '391635111f5e7eaf26f7c38268aacc83') in 0.0195237 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.813395 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '354fcf944051276eaa053abcf592ccbb') in 0.0112215 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.940974 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a522a7b5151debb2475812c72ec93408') in 0.0196582 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.540876 seconds.
+  path: Assets/resume_button.png
+  artifactKey: Guid(b26ba0965d529794baffb73cc17d82cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/resume_button.png using Guid(b26ba0965d529794baffb73cc17d82cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ea4847c59e06936c0d00e220f8576d84') in 0.0109633 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.909039 seconds.
+  path: Assets/resume_button.png
+  artifactKey: Guid(b26ba0965d529794baffb73cc17d82cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/resume_button.png using Guid(b26ba0965d529794baffb73cc17d82cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '170194146338eb75cd619058632dd1a4') in 0.0129087 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.230513 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f0e4839544833c4ff16c1e5587e58311') in 0.0188425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 58
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.983470 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8e33d88f52daa7b6f75792cb1bf5a7b0') in 0.0207848 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 59
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.865558 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4918e04641e5c83dba01e00901ecf307') in 0.019108 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 59
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.466102 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e36a85118c88c847fdbbb9c8660a46e3') in 0.0111253 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 59
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.037817 seconds.
+  path: Assets/hoverresume_button.webp
+  artifactKey: Guid(d456a3dce77bdb149bc222e2cf92a779) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hoverresume_button.webp using Guid(d456a3dce77bdb149bc222e2cf92a779) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b4b890770897acd9ea6eb4596dba73c2') in 0.0009085 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Materials/Yellow.mat
-  artifactKey: Guid(e528a45e286cc0a49a7ebc3de809e022) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Materials/Yellow.mat using Guid(e528a45e286cc0a49a7ebc3de809e022) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '974ce2bbb752b438dbde9de8a457669e') in 0.0137715 seconds
+  Time since last request: 5.176746 seconds.
+  path: Assets/hoverresume_button.png
+  artifactKey: Guid(7da905fa4ce911c4698575e8b57b13f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hoverresume_button.png using Guid(7da905fa4ce911c4698575e8b57b13f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e425305aff1e4476a95165bf92cf0cc4') in 0.0099425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.924113 seconds.
+  path: Assets/hoverresume_button.png
+  artifactKey: Guid(7da905fa4ce911c4698575e8b57b13f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/hoverresume_button.png using Guid(7da905fa4ce911c4698575e8b57b13f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3ffec99ed1c088e91fd6ec6ed17a3577') in 0.0124839 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/Scenes/Hallway.unity
-  artifactKey: Guid(293396ffdd96a4746838457338d84f18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/Hallway.unity using Guid(293396ffdd96a4746838457338d84f18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f6c1fc3d9cffac59bca4f7db19b11b8d') in 0.0094847 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+  Time since last request: 6.092646 seconds.
+  path: Assets/hoverresume_button.png
+  artifactKey: Guid(7da905fa4ce911c4698575e8b57b13f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/hoverresume_button.png using Guid(7da905fa4ce911c4698575e8b57b13f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '572e661fff9f9b8cfdf0743cfd029516') in 0.0102331 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Materials/Blue.mat
-  artifactKey: Guid(e391c44be904a194881281c87394fd9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Materials/Blue.mat using Guid(e391c44be904a194881281c87394fd9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fae969a09454518e1c11d6afe9a5d557') in 0.0164412 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+  Time since last request: 0.912296 seconds.
+  path: Assets/hoverresume_button.png
+  artifactKey: Guid(7da905fa4ce911c4698575e8b57b13f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/hoverresume_button.png using Guid(7da905fa4ce911c4698575e8b57b13f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b1632c54aa1e544788310c5c1d5eadac') in 0.0120983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
+========================================================================
+Received Import Request.
+  Time since last request: 8.125297 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c272f80d94c319cdeb9597fd68a36f80') in 0.0114745 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 59
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.937314 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '752b95cca0f0daa6e059ed98845a4d33') in 0.0207858 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 59
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.418129 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f03b4cac4fd8267d75558b44a094267b') in 0.012654 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 60
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.935642 seconds.
+  path: Assets/Canvas.prefab
+  artifactKey: Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Canvas.prefab using Guid(f9550210ca65cf84588441558b299265) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '940077f0006abfb72d33f414a3bf7471') in 0.02005 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 60
+
+========================================================================
+Received Import Request.
+  Time since last request: 2651.318145 seconds.
+  path: Assets/Scenes/Room.scenetemplate
+  artifactKey: Guid(c92c2365ab499ea46b851da13fcc2f23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Room.scenetemplate using Guid(c92c2365ab499ea46b851da13fcc2f23) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0892189c256d97e89251adde7ec6ab9f') in 0.0456172 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.061451 seconds.
+  path: Assets/Scenes/Room.scenetemplate
+  artifactKey: Guid(c92c2365ab499ea46b851da13fcc2f23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Room.scenetemplate using Guid(c92c2365ab499ea46b851da13fcc2f23) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '707d4161324f3b7c5e6bd577e4475a56') in 0.0296888 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 163
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.928534 seconds.
+  path: Assets/Scenes/Room.scenetemplate
+  artifactKey: Guid(c92c2365ab499ea46b851da13fcc2f23) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Room.scenetemplate using Guid(c92c2365ab499ea46b851da13fcc2f23) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '161b88bcbceec4949485ec63c58eb33c') in 0.0296607 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 163
+
