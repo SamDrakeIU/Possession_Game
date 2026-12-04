@@ -8,9 +8,18 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Possseion.unity
     guid: f394bc6e2b9a1e94894981b33a99c1d7
+  - enabled: 0
+    path: Assets/Scenes/Room Template.unity
+    guid: 2e868f8c724e2ae41b60be1181e4d2a8
+  - enabled: 1
+    path: Assets/Scenes/Room 2.unity
+    guid: dd09f9e9a3a1dfd41a836c0ac818f120
+  - enabled: 1
+    path: Assets/Scenes/Hallway.unity
+    guid: 293396ffdd96a4746838457338d84f18
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: b6dbbf07706853d48bf42521d8342869, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -6,24 +6,31 @@ using TMPro;
 public class LevelStart : MonoBehaviour
 {
     public TextMeshProUGUI prompt;
-    
-    void OnTriggerEnter(Collider other)
+    private bool nearDoor = false;
+    private string scene;
+    void Update()
     {
-        if(other.gameObject.tag == "Door")
-        {
-            
-            string scene = Variables.Object(other.gameObject).Get<string>("sceneName");
-            prompt.text = "Enter " + scene + "?";
-            prompt.enabled = true;
-            if(Input.GetKey("e"))
+        if(Input.GetKeyDown(KeyCode.E) && nearDoor)
             {
                 SceneManager.LoadScene(scene);
             }
+    }
+    void OnTriggerEnter(Collider other)
+    {
+        if(other.gameObject.CompareTag("Door"))
+        {
+            
+            scene = Variables.Object(other.gameObject).Get<string>("sceneName");
+            prompt.text = "Enter " + scene + "?";
+            prompt.enabled = true;
+            nearDoor = true;
+            
             
         }
     }
     void OnTriggerExit(Collider other)
     {
         prompt.enabled = false;
+        nearDoor = false;
     }
 }
