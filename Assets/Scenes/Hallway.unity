@@ -515,28 +515,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 016f4f273356e6a4ba1cc7ac28ef4f18, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
---- !u!1 &595069588 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5854114654910831547, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-  m_PrefabInstance: {fileID: 5610907529327913317}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &595069591
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 595069588}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"sceneName","value":{"$content":"Room
-      2","$type":"System.String"},"typeHandle":{"Identification":"System.String,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
 --- !u!1 &690761067 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1021576290279319298, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
@@ -560,28 +538,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   prompt: {fileID: 1710822807}
---- !u!1 &743959955 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3578013376857065692, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-  m_PrefabInstance: {fileID: 5610907529327913317}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &743959958
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 743959955}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"sceneName","value":{"$content":"Room
-      1","$type":"System.String"},"typeHandle":{"Identification":"System.String,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
 --- !u!1 &961739749
 GameObject:
   m_ObjectHideFlags: 0
@@ -757,7 +713,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
   _data:
     _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"sceneName","value":{"$content":"Room
-      10","$type":"System.String"},"typeHandle":{"Identification":"System.String,
+      1","$type":"System.String"},"typeHandle":{"Identification":"System.String,
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
     _objectReferences: []
 --- !u!1001 &1086692184
@@ -849,50 +805,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 690761073}
   m_SourcePrefab: {fileID: 100100000, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
---- !u!1 &1199119147 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8785071593834357810, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-  m_PrefabInstance: {fileID: 5610907529327913317}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1199119150
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1199119147}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"sceneName","value":{"$content":"Room
-      5","$type":"System.String"},"typeHandle":{"Identification":"System.String,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
---- !u!1 &1214040576 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8995804859022782770, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-  m_PrefabInstance: {fileID: 5610907529327913317}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1214040579
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1214040576}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"sceneName","value":{"$content":"Room
-      8","$type":"System.String"},"typeHandle":{"Identification":"System.String,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
 --- !u!1001 &1550451470
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1124,29 +1036,8 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 855640208773975211, guid: f9550210ca65cf84588441558b299265, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1710822806}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5055589896828048954, guid: f9550210ca65cf84588441558b299265, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1599703987}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f9550210ca65cf84588441558b299265, type: 3}
---- !u!1 &1599703986 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5055589896828048954, guid: f9550210ca65cf84588441558b299265, type: 3}
-  m_PrefabInstance: {fileID: 1599703985}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1599703987
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1599703986}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 016f4f273356e6a4ba1cc7ac28ef4f18, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PauseManager
-  pauseMenuUI: {fileID: 1599703986}
 --- !u!1 &1710822805
 GameObject:
   m_ObjectHideFlags: 0
@@ -1284,28 +1175,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1710822805}
   m_CullTransparentMesh: 1
---- !u!1 &1767625998 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 558731970255471176, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-  m_PrefabInstance: {fileID: 5610907529327913317}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1767626001
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1767625998}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"sceneName","value":{"$content":"Room
-      4","$type":"System.String"},"typeHandle":{"Identification":"System.String,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
 --- !u!114 &1798867559 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5215354467514798832, guid: f9550210ca65cf84588441558b299265, type: 3}
@@ -1347,51 +1216,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
   _data:
     _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"sceneName","value":{"$content":"Room
-      6","$type":"System.String"},"typeHandle":{"Identification":"System.String,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
---- !u!1 &1879796278 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6731800490106454430, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-  m_PrefabInstance: {fileID: 5610907529327913317}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1879796281
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1879796278}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"sceneName","value":{"$content":"Room
-      9","$type":"System.String"},"typeHandle":{"Identification":"System.String,
-      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
---- !u!1 &1983028256 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8249594255527628212, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-  m_PrefabInstance: {fileID: 5610907529327913317}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1983028259
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1983028256}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
-  _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"sceneName","value":{"$content":"Room
-      7","$type":"System.String"},"typeHandle":{"Identification":"System.String,
+      2","$type":"System.String"},"typeHandle":{"Identification":"System.String,
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
     _objectReferences: []
 --- !u!1001 &5610907529327913317
@@ -1483,36 +1308,29 @@ PrefabInstance:
       value: Door 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 3578013376857065692, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 5854114654910831547, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 558731970255471176, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 8249594255527628212, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 8995804859022782770, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 6731800490106454430, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 8785071593834357810, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 806634181997704674, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 6283913594143520183, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 4672344762704698258, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 5870742982598857731, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 8671734207490291881, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 3021082093257749287, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
+    - {fileID: 2003185125520556254, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3578013376857065692, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 743959958}
-    - targetCorrespondingSourceObject: {fileID: 5854114654910831547, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 595069591}
     - targetCorrespondingSourceObject: {fileID: 7948039676042099047, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
       insertIndex: -1
       addedObject: {fileID: 191535004}
-    - targetCorrespondingSourceObject: {fileID: 558731970255471176, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1767626001}
-    - targetCorrespondingSourceObject: {fileID: 8785071593834357810, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1199119150}
     - targetCorrespondingSourceObject: {fileID: 175228328537404105, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1820886617}
-    - targetCorrespondingSourceObject: {fileID: 8249594255527628212, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1983028259}
-    - targetCorrespondingSourceObject: {fileID: 8995804859022782770, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1214040579}
-    - targetCorrespondingSourceObject: {fileID: 6731800490106454430, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1879796281}
     - targetCorrespondingSourceObject: {fileID: 2705735082624388150, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
       insertIndex: -1
       addedObject: {fileID: 981734535}
