@@ -18,7 +18,7 @@ public class PossessScript : MonoBehaviour
     public ParticleSystem poof;
 
 
-    private List<GameObject> possessableObjects;
+    private HashSet<GameObject> possessableObjects;
 
     private String possessedName;
     private int possessableIndex;
@@ -33,7 +33,7 @@ public class PossessScript : MonoBehaviour
         possessableIndex = 0;
         possessPrompt.enabled = false;
         depossessPrompt.enabled = false;
-        possessableObjects = new List<GameObject>();
+        possessableObjects = new HashSet<GameObject>();
     }
 
     // Update is called once per frame
@@ -41,16 +41,16 @@ public class PossessScript : MonoBehaviour
     {
         if(Mouse.current != null && 
             Mouse.current.scroll.IsActuated() && 
-            possessableObjects.Count() > 1)
+            possessableObjects.Count > 1)
         {
-            int i = (int)MathF.Round(Input.GetAxis("Mouse ScrollWheel"), MidpointRounding.AwayFromZero);
+            int i = Input.GetAxis("Mouse ScrollWheel") > 0f ? 1 : -1;
             SwitchPossessedObject(i);
         }
         
         
         if (Keyboard.current != null && 
             Keyboard.current.eKey.wasPressedThisFrame && 
-            possessableObjects.Count() > 0)
+            possessableObjects.Count > 0)
         {
             poof.Play();
             if(!possessing)
@@ -74,7 +74,7 @@ public class PossessScript : MonoBehaviour
                 SetPossessedName(other.gameObject);
                 possessPrompt.text = "Press E to Possess " + possessedName;
                 depossessPrompt.text = "Press E to Depossess" + possessedName;
-                possessedObject = possessableObjects[0];
+                possessedObject = possessableObjects.ElementAt(0);
             }
         }
         else if(other.CompareTag(Variables.Object(possessedObject).Get<string>("Zone"))
@@ -96,7 +96,7 @@ public class PossessScript : MonoBehaviour
             if(possessableObjects.Remove(possessable.gameObject))
             {
                 Console.WriteLine("Object Removed from list");
-                Console.WriteLine("Possessable objects = " + possessableObjects.Count());
+                Console.WriteLine("Possessable objects = " + possessableObjects.Count);
             }
             
             if(possessableObjects.Count == 0)
@@ -128,8 +128,8 @@ public class PossessScript : MonoBehaviour
 
     private void SwitchPossessedObject(int i)
     {
-        possessableIndex = (possessableIndex + i) % possessableObjects.Count();
-        possessedObject = possessableObjects[possessableIndex];
+        possessableIndex = (possessableIndex + i) % possessableObjects.Count;
+        possessedObject = possessableObjects.ElementAt(possessableIndex);
         SetPossessedName(possessedObject);
         possessPrompt.text = "Press E to Possess " + possessedName;
     }

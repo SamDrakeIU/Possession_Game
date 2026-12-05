@@ -26,7 +26,7 @@ public class PauseManager : MonoBehaviour
 
         {
 
-            if (isPaused = false)
+            if (isPaused == true)
 
             {
                 Resume();
