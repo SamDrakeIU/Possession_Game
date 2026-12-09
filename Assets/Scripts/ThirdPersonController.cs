@@ -1,4 +1,6 @@
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.InputSystem.Android.LowLevel;
 
 [RequireComponent(typeof(CharacterController))]
 public class ThirdPersonController : MonoBehaviour
@@ -54,8 +56,17 @@ public class ThirdPersonController : MonoBehaviour
         // Get WASD / Controller inputs
         float horizontal = Input.GetAxisRaw("Horizontal");
         float vertical = Input.GetAxisRaw("Vertical");
-        Vector3 direction = new Vector3(horizontal, 0f, vertical).normalized;
+        Vector3 upDown = Vector3.zero;
 
+        if(Input.GetKey(KeyCode.Space))
+        {
+            upDown = Vector3.up;
+        } else if (Input.GetKey(KeyCode.LeftShift))
+        {
+            upDown = Vector3.down;
+        }
+        Vector3 direction = new Vector3(horizontal, 0.0f, vertical).normalized;
+        
         if (direction.magnitude >= 0.1f)
         {
             // Calculate angle relative to the camera's facing direction
@@ -66,7 +77,7 @@ public class ThirdPersonController : MonoBehaviour
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
 
             // Move in the direction the camera is facing
-            Vector3 moveDir = Quaternion.Euler(0f, targetAngle, 0f) * Vector3.forward;
+            Vector3 moveDir = Quaternion.Euler(0f, targetAngle, 0f) * (Vector3.forward + upDown);
             controller.Move(moveDir.normalized * moveSpeed * Time.deltaTime);
         }
 
