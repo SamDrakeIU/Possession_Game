@@ -8,6 +8,11 @@ public class LevelStart : MonoBehaviour
     public TextMeshProUGUI prompt;
     private bool nearDoor = false;
     private string scene;
+
+    void Start()
+    {
+        prompt.enabled = false;
+    }
     void Update()
     {
         if(Input.GetKeyDown(KeyCode.E) && nearDoor)

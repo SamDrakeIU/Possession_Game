@@ -15,11 +15,20 @@ EditorBuildSettings:
     path: Assets/Scenes/Room Template.unity
     guid: 2e868f8c724e2ae41b60be1181e4d2a8
   - enabled: 1
-    path: Assets/Scenes/Room 2.unity
-    guid: dd09f9e9a3a1dfd41a836c0ac818f120
+    path: Assets/Scenes/Start.unity
+    guid: 570564bf1023aa2458ee4936692149bc
   - enabled: 1
     path: Assets/Scenes/Hallway.unity
     guid: 293396ffdd96a4746838457338d84f18
+  - enabled: 1
+    path: Assets/Scenes/Room 1.unity
+    guid: 1822ee896c437314f9bdcd9bab9a703f
+  - enabled: 1
+    path: Assets/Scenes/Room 2.unity
+    guid: dd09f9e9a3a1dfd41a836c0ac818f120
+  - enabled: 1
+    path: Assets/Scenes/Room 3.unity
+    guid: ead619fba02d61d40bb6b8d5a4d82159
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: b6dbbf07706853d48bf42521d8342869, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

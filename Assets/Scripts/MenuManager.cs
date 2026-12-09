@@ -1,7 +1,7 @@
-using Unity.XR.Oculus.Input;
+
 using UnityEngine;
-using UnityEngine.InputSystem;
-using UnityEngine.SceneManagement;
+
+
 using UnityEngine.UIElements;
 
 
@@ -11,13 +11,14 @@ public class PauseManager : MonoBehaviour
 
     public GameObject pauseMenuUI;
 
-    private GameObject panel;
-    private PlayerInput playerInput;
     private bool isPaused = false;
     //public static bool isPaused = false;
 
-    private InputAction pauseAction;
 
+    void Start()
+    {
+        pauseMenuUI.SetActive(false);
+    }
     void Update()
 
     {
@@ -26,7 +27,7 @@ public class PauseManager : MonoBehaviour
 
         {
 
-            if (isPaused = false)
+            if (isPaused == true)
 
             {
                 Resume();
@@ -67,15 +68,7 @@ public class PauseManager : MonoBehaviour
     }
 
 
-    public void RestartGame()
-
-    {
-
-        Time.timeScale = 1f;
-
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-
-    }
+    
 
 
     public void ExitGame()

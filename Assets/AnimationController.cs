@@ -1,4 +1,6 @@
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.InputSystem.Android.LowLevel;
 
 [RequireComponent(typeof(Animator))]
 [RequireComponent(typeof(CharacterController))]
@@ -67,14 +69,17 @@ public class PlayerController : MonoBehaviour
         // Movement speed scales with speedParam
         float currentSpeed = maxMoveSpeed * speedParam;
         Vector3 horizontalMove = moveDir * currentSpeed;
+        
+        
 
-        // Simple gravity for CharacterController
-        if (controller.isGrounded && verticalVelocity < 0f)
-            verticalVelocity = -2f; // keep grounded
-
-        verticalVelocity += Gravity * Time.deltaTime;
-
-        Vector3 velocity = horizontalMove + Vector3.up * verticalVelocity;
+        Vector3 velocity = horizontalMove;
+        if(Input.GetKey(KeyCode.Space))
+        {
+            velocity += Vector3.up * currentSpeed;
+        } else if (Input.GetKey(KeyCode.LeftShift))
+        {
+            velocity += Vector3.down * currentSpeed;
+        }
         controller.Move(velocity * Time.deltaTime);
     }
 
