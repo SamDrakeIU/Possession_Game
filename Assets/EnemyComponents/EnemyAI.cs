@@ -38,7 +38,7 @@ public class EnemyAI : MonoBehaviour
         float distanceToPlayer = Vector3.Distance(transform.position, player.position);
         if (distanceToPlayer < resetDistance)
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            Debug.Log("Reset");
         }
 
         if (FOV.canSeePlayer == true)
@@ -104,6 +104,6 @@ public class EnemyAI : MonoBehaviour
     void Chase()
     {
         agent.isStopped = false;
-        agent.SetDestination(player.position);
+       
     }
 }
