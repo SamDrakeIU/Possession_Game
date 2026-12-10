@@ -56,7 +56,7 @@ ExportedObj/
 *.unityproj
 *.sln
 *.slnx
-/[尝]ogs/
+/[Ll]ogs/
 /[Uu]ser[Ss]ettings/
 /[Mm]emory[Cc]aptures/
 /[Rr]ecordings/
@@ -76,6 +76,7 @@ ExportedObj/
 *.mdb
 *.opendb
 *.VC.db
+*.log
 
 # Unity3D generated meta files
 *.pidb.meta
@@ -94,6 +95,7 @@ mono_crash.*
 *.unitypackage
 *.unitypackage.meta
 *.app
+*.log
 
 # Crashlytics generated file
 crashlytics-build.properties
