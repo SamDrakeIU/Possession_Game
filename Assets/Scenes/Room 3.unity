@@ -2880,6 +2880,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1021576290279319298, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
       insertIndex: -1
       addedObject: {fileID: 680265047}
+    - targetCorrespondingSourceObject: {fileID: 1021576290279319298, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 680265048}
   m_SourcePrefab: {fileID: 100100000, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
 --- !u!114 &376656997 stripped
 MonoBehaviour:
@@ -4078,6 +4081,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Return
   prompt: {fileID: 855905559}
+--- !u!114 &680265048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 376656998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c090ef6b29998e4f8f9f518a9c3311b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PossessScript
+  possessPrompt: {fileID: 2134211770}
+  depossessPrompt: {fileID: 1355434505}
+  poof: {fileID: 912215630}
+  possessing: 0
 --- !u!1 &690031049 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1789791437672457362, guid: 76d06e5e09d5adb47864f93c11d3e211, type: 3}
