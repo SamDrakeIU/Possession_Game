@@ -191,6 +191,6 @@ public class PossessScript : MonoBehaviour
         }
         if (!hasBounds) return;
 
-        controller
+    
     }
 }
