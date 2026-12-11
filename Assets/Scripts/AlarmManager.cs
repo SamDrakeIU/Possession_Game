@@ -15,6 +15,7 @@ public class AlarmManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        loseScreen.SetActive(false);
         alarmLevel = 0;
     }
 

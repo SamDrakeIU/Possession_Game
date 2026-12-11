@@ -10,6 +10,7 @@ TagManager:
   - Purple Zone
   - Blue Zone
   - Door
+  - note
   layers:
   - Default
   - TransparentFX
@@ -20,7 +21,7 @@ TagManager:
   - Objects
   - Ghost
   - Wall
-  - 
+  - note
   - 
   - 
   - 

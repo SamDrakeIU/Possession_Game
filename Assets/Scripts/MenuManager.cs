@@ -8,6 +8,7 @@ using UnityEngine.UIElements;
 public class PauseManager : MonoBehaviour
 
 {
+    public GameObject noteScreen;
     public NoteCollector collector;
     public VideoPlayer tutorialVideo;
     public GameObject pauseMenuUI;
@@ -47,7 +48,7 @@ public class PauseManager : MonoBehaviour
     public void Resume()
 
     {
-
+        noteScreen.SetActive(false);
         pauseMenuUI.SetActive(false);
 
         Time.timeScale = 1f;

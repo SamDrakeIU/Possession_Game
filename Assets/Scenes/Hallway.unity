@@ -768,6 +768,11 @@ MonoBehaviour:
   minPitch: 0
   maxPitch: 60
   overhead: 0
+--- !u!198 &975034352 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 2076295869897540447, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
+  m_PrefabInstance: {fileID: 1086692184}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &981734532 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2705735082624388150, guid: 1af571ddd65906f46baf8308f3bb0044, type: 3}
@@ -855,6 +860,10 @@ PrefabInstance:
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 1546269430377374624, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
+      propertyPath: poof
+      value: 
+      objectReference: {fileID: 975034352}
+    - target: {fileID: 1546269430377374624, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
@@ -869,6 +878,10 @@ PrefabInstance:
     - target: {fileID: 2682162600317774205, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
       propertyPath: maxMoveSpeed
       value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6041078610077823784, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -932,6 +945,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7754480699373326938, guid: 87f683b7b846ef744931ee124e9d0b5a, type: 3}
+      propertyPath: collector
+      value: 
+      objectReference: {fileID: 11400000, guid: 9bc06cbadcd7f8446937d2e76d50fea4, type: 2}
+    - target: {fileID: 7754480699373326938, guid: 87f683b7b846ef744931ee124e9d0b5a, type: 3}
+      propertyPath: noteScreen
+      value: 
+      objectReference: {fileID: 1718011828}
+    - target: {fileID: 7754480699373326938, guid: 87f683b7b846ef744931ee124e9d0b5a, type: 3}
       propertyPath: pauseMenuUI
       value: 
       objectReference: {fileID: 281695460}
@@ -958,7 +979,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 398764194154565179, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 855640208773975211, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_Pivot.x
@@ -1040,10 +1061,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1644673935572095126, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2389388876992906538, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_TargetTexture
       value: 
       objectReference: {fileID: 8400000, guid: b156d1ece56a890478105de587a6deab, type: 2}
+    - target: {fileID: 2726849980363510775, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3815805192161151111, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_SpriteState.m_PressedSprite
       value: 
@@ -1082,11 +1111,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4259236085856724829, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4267345228481373896, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4795530013251437194, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5055589896828048954, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_IsActive
@@ -1104,11 +1137,43 @@ PrefabInstance:
       propertyPath: m_HorizontalAlignment
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 5297123425794335422, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5395164012270808801, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 305642944}
     - target: {fileID: 5395164012270808801, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Tutorial
+      objectReference: {fileID: 0}
+    - target: {fileID: 5735602955002443092, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 305642944}
+    - target: {fileID: 5735602955002443092, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: RestartLevel
+      objectReference: {fileID: 0}
+    - target: {fileID: 5735602955002443092, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PauseManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5735602955002443092, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6084098810386414096, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6087042395920725280, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 305642944}
+    - target: {fileID: 6087042395920725280, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: Tutorial
       objectReference: {fileID: 0}
@@ -1173,6 +1238,11 @@ GameObject:
 --- !u!328 &1599703987 stripped
 VideoPlayer:
   m_CorrespondingSourceObject: {fileID: 2389388876992906538, guid: f9550210ca65cf84588441558b299265, type: 3}
+  m_PrefabInstance: {fileID: 1599703985}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1718011828 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6084098810386414096, guid: f9550210ca65cf84588441558b299265, type: 3}
   m_PrefabInstance: {fileID: 1599703985}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &1798867559 stripped

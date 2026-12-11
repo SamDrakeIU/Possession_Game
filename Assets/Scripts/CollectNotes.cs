@@ -1,16 +1,21 @@
 using UnityEngine;
-
+using Unity.VisualScripting;
+using UnityEngine.UI;
 public class CollectNotes : MonoBehaviour
 {
     public NoteCollector collector;
     public GameObject winScreen;
+    public Image note;
 
+    private Sprite noteSprite = null;
     private int notesCollected = 0;
     public int level;
     private int levelNotes;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        winScreen.SetActive(false);
+        note.gameObject.SetActive(false);
         switch(level)
         {
             case 1: levelNotes = NoteCollector.NOTES_TO_COLLECT_LVL1; break;
@@ -18,7 +23,7 @@ public class CollectNotes : MonoBehaviour
             case 3: levelNotes = NoteCollector.NOTES_TO_COLLECT_LVL3; break;
             default: break;
         }
-        winScreen.SetActive(false);
+        
     }
 
     // Update is called once per frame
@@ -41,8 +46,11 @@ public class CollectNotes : MonoBehaviour
     {
         if(other.CompareTag("note"))
         {
+            note.gameObject.SetActive(true);
             other.gameObject.SetActive(false);
             notesCollected++;
+            noteSprite = Variables.Object(other.gameObject).Get<Sprite>("NoteSprite");
+            note.sprite = noteSprite;
         }
     }
 }
