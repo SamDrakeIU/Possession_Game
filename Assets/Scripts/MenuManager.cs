@@ -1,16 +1,17 @@
 
 using UnityEngine;
-
-
+using UnityEngine.Video;
+using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
 
 public class PauseManager : MonoBehaviour
 
 {
-
+    public NoteCollector collector;
+    public VideoPlayer tutorialVideo;
     public GameObject pauseMenuUI;
-
+    public GameObject tutorialScreen;
     private bool isPaused = false;
     //public static bool isPaused = false;
 
@@ -18,6 +19,7 @@ public class PauseManager : MonoBehaviour
     void Start()
     {
         pauseMenuUI.SetActive(false);
+        tutorialScreen.SetActive(false);
     }
     void Update()
 
@@ -52,6 +54,12 @@ public class PauseManager : MonoBehaviour
 
         isPaused = false;
 
+        if(!tutorialVideo.isPaused)
+        {
+            tutorialVideo.Pause();
+            tutorialScreen.SetActive(false);
+        }
+
     }
 
 
@@ -82,5 +90,27 @@ public class PauseManager : MonoBehaviour
         Debug.Log("Exit requested (won’t quit in editor)");
 
     }
+    public void Tutorial()
+    {
+        pauseMenuUI.SetActive(false);
+        tutorialScreen.SetActive(true);
+        tutorialVideo.Play();
+    }
 
+    public void RestartLevel()
+    {
+        string sceneName = SceneManager.GetActiveScene().name;
+        SceneManager.LoadScene(sceneName);
+    }
+
+    public void Restart()
+    {
+        collector.Reset();
+        SceneManager.LoadScene("Hallway");
+    }
+
+    public void Next()
+    {
+        SceneManager.LoadScene("Hallway");
+    }
 }
