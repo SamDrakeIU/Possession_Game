@@ -5,12 +5,12 @@ using UnityEngine.UI;
 public class AlarmManager : MonoBehaviour
 {
     private float alarmLevel;
-
+    public GameObject loseScreen;
     public PossessScript player;
     public Slider awarenessMeter;
     public int possessedAlarmRate;
     public int ghostAlarmRate;
-    public EnemyAI[] enemies;
+    public FieldOfView enemy;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -23,12 +23,9 @@ public class AlarmManager : MonoBehaviour
     {
         int alarmRate = 1;
         bool aware = false;
-        foreach (EnemyAI enemy in enemies)
+        if(enemy.canSeePlayer)
         {
-            if(enemy.currentState == EnemyAI.AIState.Chase)
-            {
-                aware = true;
-            }
+            aware = true;
         }
         if(player.possessing)
         {
@@ -49,8 +46,8 @@ public class AlarmManager : MonoBehaviour
         awarenessMeter.value = Mathf.Clamp(alarmLevel, 0, 50);
         if(alarmLevel > 50)
         {
-            string currentSceneName = SceneManager.GetActiveScene().name;
-            SceneManager.LoadScene(currentSceneName);
+            Time.timeScale = 0f;
+            loseScreen.SetActive(true);
         }
     }
 }

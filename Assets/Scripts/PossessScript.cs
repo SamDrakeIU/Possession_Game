@@ -76,7 +76,7 @@ public class PossessScript : MonoBehaviour
                 possessPrompt.enabled = true;
                 SetPossessedName(other.gameObject);
                 possessPrompt.text = "Press E to Possess " + possessedName;
-                depossessPrompt.text = "Press E to Depossess" + possessedName;
+                depossessPrompt.text = "Press E to Depossess " + possessedName;
                 possessedObject = possessableObjects.ElementAt(0);
             }
         }
@@ -143,7 +143,9 @@ public class PossessScript : MonoBehaviour
             if(collider is CharacterController) continue;
             collider.enabled = false;
         }
+        controller.enabled = false;
         transform.position = snapTo;
+        controller.enabled = true;
         possessPrompt.enabled = false;
         depossessPrompt.enabled = true;
         DisableRenderers();
@@ -168,29 +170,5 @@ public class PossessScript : MonoBehaviour
         }
         possessedObject.layer = LayerMask.NameToLayer("Default");
     }
-    private void ResizeController(GameObject possessed)
-    {
-        Collider[] colliders = possessed.GetComponentsInChildren<Collider>();
-        
-        Bounds possessedBounds = new Bounds();
-        bool hasBounds = false;
-
-        foreach (Collider collider in colliders)
-        {
-            if(!collider.enabled || collider.isTrigger) continue;
-
-            if(!hasBounds)
-            {
-                possessedBounds = collider.bounds;
-                hasBounds = true;
-            }
-            else
-            {
-                possessedBounds.Encapsulate(collider.bounds);
-            }
-        }
-        if (!hasBounds) return;
-
     
-    }
 }

@@ -7,7 +7,7 @@ public class EnemyAI : MonoBehaviour
 {
 
     private const int ALARM_RATE = 5;
-    public enum AIState { Idle, Patrol, Chase }
+    public enum AIState { Idle, Patrol,}
     public AIState currentState;
 
     public float alarmLevel;
@@ -41,15 +41,7 @@ public class EnemyAI : MonoBehaviour
             Debug.Log("Reset");
         }
 
-        if (FOV.canSeePlayer == true)
-        {
-            currentState = AIState.Chase;
-
-        }
-        else if (currentState == AIState.Chase && distanceToPlayer > detectionRange)
-        {
-            currentState = AIState.Patrol;
-        }
+        
 
         switch (currentState)
         {
@@ -59,15 +51,12 @@ public class EnemyAI : MonoBehaviour
             case AIState.Patrol:
                 Patrol();
                 break;
-            case AIState.Chase:
-                Chase();
-                break;
         }
     }
 
     void FixedUpdate()
     {
-        if (currentState == AIState.Chase)
+        if (FOV.canSeePlayer)
         {
             alarmLevel += ALARM_RATE * Time.deltaTime;
         }
@@ -101,9 +90,4 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
-    void Chase()
-    {
-        agent.isStopped = false;
-       
-    }
 }

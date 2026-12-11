@@ -107,6 +107,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5dc2bcf3887d35849a3478e4bcfe8d38, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1546269430377374624}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5dc2bcf3887d35849a3478e4bcfe8d38, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6041078610077823784}
   m_SourcePrefab: {fileID: 100100000, guid: 5dc2bcf3887d35849a3478e4bcfe8d38, type: 3}
 --- !u!4 &389155191363943864 stripped
 Transform:
@@ -192,13 +195,27 @@ MonoBehaviour:
   m_GameObject: {fileID: 1021576290279319298}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b03dff770e55c324f88eba43efaf2f29, type: 3}
+  m_Script: {fileID: 11500000, guid: 8c090ef6b29998e4f8f9f518a9c3311b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   possessPrompt: {fileID: 0}
   depossessPrompt: {fileID: 0}
   poof: {fileID: 0}
   possessing: 0
+--- !u!114 &6041078610077823784
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1021576290279319298}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09967405d837a3442a9456211ff38a55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectNotes
+  collect: {fileID: 11400000, guid: 9bc06cbadcd7f8446937d2e76d50fea4, type: 2}
+  winScreen: {fileID: 0}
 --- !u!1001 &8003851015892802445
 PrefabInstance:
   m_ObjectHideFlags: 0
