@@ -726,7 +726,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4267345228481373896, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4869953726196349835, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_Sprite
@@ -762,7 +762,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5055589896828048954, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5215354467514798832, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_text
@@ -2176,6 +2176,10 @@ PrefabInstance:
       propertyPath: note
       value: 
       objectReference: {fileID: 125899705}
+    - target: {fileID: 6041078610077823784, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
+      propertyPath: level
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6041078610077823784, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
       propertyPath: collector
       value: 

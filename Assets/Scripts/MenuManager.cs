@@ -100,18 +100,21 @@ public class PauseManager : MonoBehaviour
 
     public void RestartLevel()
     {
+        Time.timeScale = 1f;
         string sceneName = SceneManager.GetActiveScene().name;
         SceneManager.LoadScene(sceneName);
     }
 
     public void Restart()
     {
+        Time.timeScale = 1f;
         collector.Reset();
         SceneManager.LoadScene("Hallway");
     }
 
     public void Next()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("Hallway");
     }
 }
