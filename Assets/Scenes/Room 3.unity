@@ -2896,9 +2896,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1021576290279319298, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
       insertIndex: -1
       addedObject: {fileID: 680265047}
-    - targetCorrespondingSourceObject: {fileID: 1021576290279319298, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 680265048}
   m_SourcePrefab: {fileID: 100100000, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
 --- !u!1 &376656998 stripped
 GameObject:
@@ -4215,22 +4212,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Return
   prompt: {fileID: 855905559}
---- !u!114 &680265048
+--- !u!114 &680265049 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 1546269430377374624, guid: 45e6e457e27e0d348bf9e6ad68642b28, type: 3}
+  m_PrefabInstance: {fileID: 376656996}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 376656998}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8c090ef6b29998e4f8f9f518a9c3311b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PossessScript
-  possessPrompt: {fileID: 2134211770}
-  depossessPrompt: {fileID: 1355434505}
-  poof: {fileID: 912215630}
-  possessing: 0
+  m_EditorClassIdentifier: 
 --- !u!1 &690031049 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1789791437672457362, guid: 76d06e5e09d5adb47864f93c11d3e211, type: 3}
@@ -5277,6 +5269,22 @@ PrefabInstance:
       value: PauseManager, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 5651401577714295661, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 5735602955002443092, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1173132435}
+    - target: {fileID: 5735602955002443092, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: RestartLevel
+      objectReference: {fileID: 0}
+    - target: {fileID: 5735602955002443092, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PauseManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5735602955002443092, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
@@ -11494,7 +11502,7 @@ PrefabInstance:
     - target: {fileID: 1486657839268332008, guid: fb5f508c33a8f574aa30aa4eb7439e3d, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 680265048}
+      objectReference: {fileID: 680265049}
     - target: {fileID: 1486657839268332008, guid: fb5f508c33a8f574aa30aa4eb7439e3d, type: 3}
       propertyPath: loseScreen
       value: 

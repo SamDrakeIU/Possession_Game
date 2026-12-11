@@ -1121,6 +1121,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4869953726196349835, guid: f9550210ca65cf84588441558b299265, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 96803251, guid: feb53de9942cb664c9cfdeef1ebd3df4, type: 3}
     - target: {fileID: 5055589896828048954, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -1147,7 +1151,7 @@ PrefabInstance:
       objectReference: {fileID: 305642944}
     - target: {fileID: 5395164012270808801, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Tutorial
+      value: Resume
       objectReference: {fileID: 0}
     - target: {fileID: 5735602955002443092, guid: f9550210ca65cf84588441558b299265, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
